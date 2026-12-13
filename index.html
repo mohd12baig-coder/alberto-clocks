@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALBERTO | Luxury Watch Company</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/Style2.css">
+
+
+
+</head>
+
+<body>
+
+    <!-- UPDATED NAVBAR -->
+    <nav class="navbar navbar-expand-xl navbar-dark sticky-top alberto-navbar" id="mainNavbar">
+        <div class="container">
+
+            <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+                <div class="logo-icon">A</div>
+                <div>
+                    <div class="brand-logo">ALBERTO</div>
+                    <div class="brand-subtitle">WATCH COMPANY</div>
+                </div>
+            </a>
+
+            <!-- Mobile Cart + Toggler -->
+            <div class="d-flex align-items-center gap-2 order-xl-3">
+                <button class="nav-cart-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartOffcanvas" aria-controls="cartOffcanvas">
+                    <svg width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true">
+                        <path d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M3.102 4l1.313 7h8.17l1.313-7zM5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2"/>
+                    </svg>
+                    <span class="d-none d-sm-inline">CART</span>
+                    <span class="cart-badge" id="cartCount">0</span>
+                </button>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
+                    aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-xl-2" id="mainNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">HOME</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#collections">COLLECTIONS</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#price">PRICE LIST</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#technology">TECHNOLOGY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#stores">STORES</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#support">SUPPORT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">GALLERY</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">ABOUT</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">CONTACT</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+<!-- HERO VIDEO SECTION -->
+<section class="hero-video" id="home">
+
+    <video class="bg-video" id="heroVideo" autoplay muted loop playsinline preload="auto"
+        poster="https://assets.mixkit.co/videos/3649/3649-thumb-360-0.jpg">
+        <source src="https://assets.mixkit.co/videos/3649/3649-1080.mp4" type="video/mp4">
+        <source src="https://assets.mixkit.co/videos/3649/3649-720.mp4" type="video/mp4">
+        <source src="https://assets.mixkit.co/videos/3649/3649-360.mp4" type="video/mp4">
+        <source src="assets/video/watch-video.mp4" type="video/mp4">
+    </video>
+
+    <div class="video-overlay"></div>
+
+    <div class="container">
+        <div class="hero-content">
+
+            <p class="hero-small">
+                TIMELESS ELEGANCE • PREMIUM QUALITY
+            </p>
+
+            <div class="gold-line"></div>
+
+            <h1 class="hero-title">
+                Discover The Art Of
+                <span>Perfect Time</span>
+            </h1>
+
+            <p class="hero-description">
+                Welcome to Alberto Watch Company, where timeless
+                craftsmanship meets modern design. Discover luxury
+                watches created for extraordinary moments.
+            </p>
+
+            <a href="#collections" class="gold-btn hero-btn">
+                EXPLORE COLLECTION →
+            </a>
+
+        </div>
+    </div>
+
+</section>
+
+
+    <!-- FEATURES -->
+    <section class="features">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="feature-box"><span class="feature-symbol">◇</span><span class="feature-text">Premium
+                            Quality</span></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box"><span class="feature-symbol">♛</span><span class="feature-text">Timeless
+                            Design</span></div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-box"><span class="feature-symbol">✧</span><span class="feature-text">Trusted
+                            Brand</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COLLECTIONS -->
+    <section class="section-padding" id="collections">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <p class="section-subtitle">ALBERTO WATCH COMPANY</p>
+                <h2 class="section-title">Explore Our <span class="gold-text">Collections</span></h2>
+                <p class="section-description">Discover timeless craftsmanship and modern elegance. Find the perfect
+                    watch for every moment.</p>
+            </div>
+
+            <div class="d-flex justify-content-center flex-wrap mb-5">
+                <button class="filter-btn active" data-filter="all">All Collections</button>
+                <button class="filter-btn" data-filter="vintage">Vintage Watches</button>
+                <button class="filter-btn" data-filter="luxury">Luxury Watches</button>
+                <button class="filter-btn" data-filter="smart">Smart Watches</button>
+            </div>
+
+            <div class="row g-4" id="productContainer"></div>
+        </div>
+    </section>
+
+    <!-- PRICE LIST -->
+    <section class="section-padding" id="price" style="background:#080808;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle">OUR PRICING</p>
+                <h2 class="section-title">Watch <span class="gold-text">Price List</span></h2>
+                <p class="section-description">Explore our sample collection prices in Pakistani Rupees.</p>
+            </div>
+            <div class="table-responsive">
+                <table class="table table-dark table-hover text-center align-middle">
+                    <thead style="color:#D4AF37;">
+                        <tr>
+                            <th>Collection</th>
+                            <th>Starting Price</th>
+                            <th>Highest Price</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Vintage Watches</td>
+                            <td>Rs. 16,900</td>
+                            <td>Rs. 29,000</td>
+                        </tr>
+                        <tr>
+                            <td>Luxury Watches</td>
+                            <td>Rs. 65,000</td>
+                            <td>Rs. 145,000</td>
+                        </tr>
+                        <tr>
+                            <td>Smart Watches</td>
+                            <td>Rs. 13,500</td>
+                            <td>Rs. 28,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="section-description text-center">Note: All prices are illustrative project prices.</p>
+        </div>
+    </section>
+
+    <!-- TECHNOLOGY -->
+    <section class="section-padding" id="technology">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle">INNOVATION & CRAFTSMANSHIP</p>
+                <h2 class="section-title">Our <span class="gold-text">Technology</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4">
+                    <div class="tech-card">
+                        <div class="tech-icon">⚙</div>
+                        <h4 class="gold-text mt-3">Precision Movement</h4>
+                        <p class="section-description">Designed around reliable timekeeping and carefully selected
+                            movement styles.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="tech-card">
+                        <div class="tech-icon">◇</div>
+                        <h4 class="gold-text mt-3">Premium Materials</h4>
+                        <p class="section-description">Elegant finishes and thoughtfully selected materials create a
+                            refined look.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="tech-card">
+                        <div class="tech-icon">⌚</div>
+                        <h4 class="gold-text mt-3">Smart Innovation</h4>
+                        <p class="section-description">Modern smartwatch features bring convenience to everyday life.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STORES & INTERACTIVE MAP -->
+    <section class="section-padding" id="stores" style="background:#080808;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle">FIND ALBERTO BOUTIQUES</p>
+                <h2 class="section-title">Our <span class="gold-text">Stores &amp; Map</span></h2>
+                <p class="section-description">Visit our flagship luxury boutiques in person or select a location below to view it on the map.</p>
+            </div>
+
+            <div class="row g-4 align-items-stretch">
+                <!-- Boutique Location Selector Cards -->
+                <div class="col-lg-5 d-flex flex-column gap-3">
+                    <div class="store-card active" data-store="karachi">
+                        <div class="store-city-tag">Karachi • Flagship Boutique</div>
+                        <h4 class="store-title">Clifton Block 4 Showroom</h4>
+                        <p class="store-meta">
+                            Plot 14-C, Zamzama Boulevard, Clifton Block 4, Karachi<br>
+                            <span style="color:var(--gold);">Hours:</span> Mon – Sun, 11:00 AM – 10:00 PM<br>
+                            <span style="color:var(--gold);">Phone:</span> +92 21 3586 4410
+                        </p>
+                    </div>
+
+                    <div class="store-card" data-store="lahore">
+                        <div class="store-city-tag">Lahore • Luxury Lounge</div>
+                        <h4 class="store-title">MM Alam Road Gallery</h4>
+                        <p class="store-meta">
+                            Suite 22, Gulberg III, Main MM Alam Road, Lahore<br>
+                            <span style="color:var(--gold);">Hours:</span> Mon – Sun, 11:30 AM – 10:00 PM<br>
+                            <span style="color:var(--gold);">Phone:</span> +92 42 3575 9920
+                        </p>
+                    </div>
+
+                    <div class="store-card" data-store="islamabad">
+                        <div class="store-city-tag">Islamabad • Capital Salon</div>
+                        <h4 class="store-title">F-7 Markaz Jinnah Super</h4>
+                        <p class="store-meta">
+                            Shop 8, Beverly Centre, F-7 Markaz, Islamabad<br>
+                            <span style="color:var(--gold);">Hours:</span> Mon – Sat, 11:00 AM – 9:30 PM<br>
+                            <span style="color:var(--gold);">Phone:</span> +92 51 2651 880
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Interactive Map Frame -->
+                <div class="col-lg-7">
+                    <div class="map-wrapper">
+                        <iframe
+                            id="storeMapFrame"
+                            class="luxury-map-iframe"
+                            title="Alberto Watch Company Boutique Location Map"
+                            loading="lazy"
+                            referrerpolicy="no-referrer-when-downgrade"
+                            src="https://www.google.com/maps?q=Zamzama+Boulevard+Clifton+Karachi&output=embed">
+                        </iframe>
+
+                        <div class="map-overlay-badge">
+                            <div>
+                                <div style="color:var(--gold); font-size:0.68rem; letter-spacing:2px; text-transform:uppercase;">Selected Showroom</div>
+                                <div id="activeStoreLabel" style="font-family:var(--font-heading); font-size:1.05rem; color:#fff;">Clifton Block 4 Showroom, Karachi</div>
+                            </div>
+                            <a id="activeStoreDirections"
+                               href="https://www.google.com/maps/search/?api=1&query=Zamzama+Boulevard+Clifton+Karachi"
+                               target="_blank"
+                               rel="noopener noreferrer"
+                               class="gold-btn py-2 px-3"
+                               style="font-size:0.72rem; letter-spacing:1.5px; text-decoration:none;">
+                                GET DIRECTIONS →
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SUPPORT -->
+    <section class="section-padding" id="support">
+        <div class="container text-center">
+            <p class="section-subtitle">WE ARE HERE TO HELP</p>
+            <h2 class="section-title">Customer <span class="gold-text">Support</span></h2>
+            <p class="section-description">Need help choosing a watch? Have questions about our collection? Contact us
+                through the form below.</p>
+            <a href="#contact" class="gold-btn mt-3">CONTACT SUPPORT</a>
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section-padding" id="gallery" style="background:#080808;">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle">VISUAL COLLECTION</p>
+                <h2 class="section-title">Luxury Watch <span class="gold-text">Gallery</span></h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-4"><img class="gallery-img"
+                        src="https://zerolifestyle.co/cdn/shop/files/02_14d4c7f7-c21c-49be-8519-5f340b58ebd5.webp?v=1734007033&width=700" alt="Classic watch">
+                </div>
+                <div class="col-md-4"><img class="gallery-img"
+                        src="https://preownedwatches.net/cdn/shop/files/WhatsAppImage2026-11-17at4.22.58PM.jpg?v=1794916073&width=1200" alt="Luxury watch">
+                </div>
+                <div class="col-md-4"><img class="gallery-img"
+                        src="https://zerolifestyle.co/cdn/shop/files/3_1.webp?v=1762351893&width=400" alt="Gold watch"></div>
+                <div class="col-md-4"><img class="gallery-img"
+                        src="https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Legacy_Chrono_Arctic_Azure_Packshot_2026.webp?crop=center&height=1140&v=1792155641&width=1140" alt="Premium watch">
+                </div>
+                <div class="col-md-4"><img class="gallery-img"
+                        src="https://ronin.pk/cdn/shop/files/r13-luxe.webp?v=1748093533&width=360" alt="Modern watch">
+                </div>
+                <div class="col-md-4"><img class="gallery-img"
+                        src="https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Vanguard_Carbon_Chrono_Arctic_Tundra_Packshot_2026.webp?crop=center&height=1140&v=1792155960&width=1140" alt="Elegant watch">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section-padding about" id="about">
+        <div class="container">
+            <div class="row align-items-center g-5">
+
+                <div class="col-md-6">
+                    <video class="about-img" autoplay muted loop playsinline controls>
+                        <source src="assets/videos/video_Trim.mp4" type="video/mp4">
+                    </video>
+                </div>
+
+                <div class="col-md-6">
+                    <p class="section-subtitle">OUR STORY</p>
+
+                    <h2 class="section-title">
+                        About <span class="gold-text">ALBERTO</span>
+                    </h2>
+
+                    <p class="section-description">
+                        Alberto Watch Company represents the perfect combination of timeless
+                        elegance and modern design.
+                    </p>
+
+                    <p class="section-description">
+                        Our collections bring together vintage inspiration, luxury styling
+                        and smart technology. We believe that a watch is more than an accessory —
+                        it is a reflection of personal style.
+                    </p>
+
+                    <a href="#collections" class="gold-btn mt-3">
+                        DISCOVER OUR COLLECTION
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="section-padding" id="contact">
+        <div class="container">
+            <div class="text-center mb-5">
+                <p class="section-subtitle">GET IN TOUCH</p>
+                <h2 class="section-title">Contact <span class="gold-text">Us</span></h2>
+                <p class="section-description">We would love to hear from you.</p>
+            </div>
+
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="contact-box">
+                        <form id="contactForm">
+                            <div class="mb-3">
+                                <label class="form-label">Your Name</label>
+                                <input type="text" class="form-control" placeholder="Enter your name" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" placeholder="Enter your email" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Subject</label>
+                                <input type="text" class="form-control" placeholder="Enter subject" required>
+                            </div>
+                            <div class="mb-3">
+                                <label class="form-label">Message</label>
+                                <textarea class="form-control" rows="4" placeholder="Write your message"
+                                    required></textarea>
+                            </div>
+                            <button type="submit" class="gold-btn">SEND MESSAGE →</button>
+                            <p id="formMessage" class="gold-text mt-3"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCT MODAL -->
+    <div class="modal fade" id="productModal" tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content" style="background:#0f0f0f; border:1px solid rgba(212,175,55,0.4); color:#fff;">
+                <div class="modal-header border-secondary">
+                    <h5 class="modal-title" style="color:var(--gold);">Product Details</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row align-items-center g-4">
+                        <div class="col-md-6"><img src="" id="modalImage" class="modal-product-img img-fluid rounded"
+                                alt="Selected watch"></div>
+                        <div class="col-md-6">
+                            <p class="category-label" id="modalCategory" style="color:var(--gold); letter-spacing:2px; font-size:0.75rem; text-transform:uppercase;"></p>
+                            <h2 class="modal-title mb-3" id="modalName"></h2>
+                            <p class="section-description" id="modalDescription"></p>
+                            <h4 class="product-price my-3" id="modalPrice" style="color:var(--gold);"></h4>
+                            <p class="mb-4"><span class="gold-text">Features: </span><span id="modalFeatures"></span></p>
+                            <div class="d-grid gap-2">
+                                <button type="button" class="modal-add-cart-btn" id="modalAddToCartBtn">Add to Cart</button>
+                                <button type="button" class="modal-close-btn" data-bs-dismiss="modal">Close Details</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- SHOPPING CART OFFCANVAS DRAWER -->
+    <div class="offcanvas offcanvas-end cart-offcanvas" tabindex="-1" id="cartOffcanvas" aria-labelledby="cartOffcanvasLabel">
+        <div class="offcanvas-header">
+            <div>
+                <h5 class="offcanvas-title mb-0" id="cartOffcanvasLabel">YOUR SELECTION</h5>
+                <small style="color:#aaa; letter-spacing:1.5px; font-size:0.7rem;">ALBERTO LUXURY BOUTIQUE</small>
+            </div>
+            <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+
+        <div class="offcanvas-body" id="cartItemsContainer">
+            <!-- Cart items rendered dynamically -->
+        </div>
+
+        <div class="cart-footer" id="cartFooter" style="display:none;">
+            <div class="d-flex justify-content-between align-items-center mb-3">
+                <span style="color:#b8b8b8; letter-spacing:1.5px; font-size:0.85rem;">SUBTOTAL</span>
+                <span class="product-price fs-5" id="cartSubtotal" style="color:var(--gold);">Rs. 0</span>
+            </div>
+            <div class="d-grid gap-2">
+                <button type="button" class="modal-add-cart-btn" id="checkoutBtn">PROCEED TO CHECKOUT</button>
+                <button type="button" class="modal-close-btn" id="clearCartBtn">CLEAR CART</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- TOAST NOTIFICATION -->
+    <div class="toast-container position-fixed bottom-0 end-0 p-3" style="z-index: 1080;">
+        <div id="cartToast" class="toast alberto-toast align-items-center border-0" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="d-flex">
+                <div class="toast-body d-flex align-items-center gap-2">
+                    <span style="color:var(--gold); font-size:1.1rem;">✦</span>
+                    <span id="cartToastMessage">Added to your cart.</span>
+                </div>
+                <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+        </div>
+    </div>
+
+    <!-- LUXURY FOOTER -->
+    <footer class="alberto-footer">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Brand Column -->
+                <div class="col-lg-3 col-md-6">
+                    <div class="d-flex align-items-center justify-content-center justify-content-md-start gap-2 mb-2">
+                        <div class="logo-icon">A</div>
+                        <div>
+                            <h2 class="footer-brand mb-0">ALBERTO</h2>
+                            <p class="footer-tagline mb-0">WATCH COMPANY</p>
+                        </div>
+                    </div>
+                    <p style="color:#b8b8b8; font-size:0.9rem; line-height:1.75; margin-top:1rem;">
+                        Timeless elegance, precision horology, and modern craftsmanship curated for extraordinary moments.
+                    </p>
+                    <div class="footer-social-links">
+                        <a href="#contact" class="footer-social-link" aria-label="Instagram" title="Instagram">IG</a>
+                        <a href="#contact" class="footer-social-link" aria-label="Facebook" title="Facebook">FB</a>
+                        <a href="#contact" class="footer-social-link" aria-label="YouTube" title="YouTube">YT</a>
+                        <a href="#stores" class="footer-social-link" aria-label="Showroom Map" title="Showroom Map">⌖</a>
+                    </div>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="gold-text footer-heading">Quick Links</h5>
+                    <ul class="footer-sitemap">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#collections">Explore Collections</a></li>
+                        <li><a href="#price">Watch Price List</a></li>
+                        <li><a href="#technology">Our Technology</a></li>
+                        <li><a href="#gallery">Luxury Gallery</a></li>
+                        <li><a href="#about">About Alberto</a></li>
+                    </ul>
+                </div>
+
+                <!-- Our Collections -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="gold-text footer-heading">Collections &amp; Care</h5>
+                    <ul class="footer-sitemap">
+                        <li><a href="#collections">Vintage Watches</a></li>
+                        <li><a href="#collections">Luxury Watches</a></li>
+                        <li><a href="#collections">Smart Watches</a></li>
+                        <li><a href="#stores">Boutique Locations</a></li>
+                        <li><a href="#support">Customer Support</a></li>
+                        <li><a href="#contact">Private Appointments</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Flagship Info -->
+                <div class="col-lg-3 col-md-6">
+                    <h5 class="gold-text footer-heading">Flagship Boutique</h5>
+                    <div class="footer-contact-item">
+                        <span class="footer-contact-icon">⌖</span>
+                        <span>Plot 14-C, Zamzama Boulevard, Clifton Block 4, Karachi</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="footer-contact-icon">☎</span>
+                        <span>+92 21 3586 4410</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="footer-contact-icon">✉</span>
+                        <span>concierge@albertowatches.com</span>
+                    </div>
+                    <div class="footer-contact-item">
+                        <span class="footer-contact-icon">⌚</span>
+                        <span>Mon – Sun: 11:00 AM – 10:00 PM</span>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-line mt-4">
+            <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 pt-2">
+                <p class="footer-copyright mb-0">© 2026 Alberto Watch Company. All Rights Reserved.</p>
+                <p class="footer-copyright mb-0" style="color:var(--gold); letter-spacing:1.5px; font-size:0.75rem;">KARACHI • LAHORE • ISLAMABAD</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+        // HERO VIDEO: make sure it plays
+        (function () {
+            const v = document.getElementById("heroVideo");
+            if (!v) return;
+            v.muted = true;
+            const tryPlay = () => v.play().catch(() => { });
+            tryPlay();
+            document.addEventListener("click", tryPlay, { once: true });
+            document.addEventListener("touchstart", tryPlay, { once: true });
+        })();
+
+        // INTERACTIVE BOUTIQUE MAP SWITCHER
+        const storeLocations = {
+            karachi: {
+                label: "Clifton Block 4 Showroom, Karachi",
+                embedUrl: "https://www.google.com/maps?q=Zamzama+Boulevard+Clifton+Karachi&output=embed",
+                directionsUrl: "https://www.google.com/maps/search/?api=1&query=Zamzama+Boulevard+Clifton+Karachi"
+            },
+            lahore: {
+                label: "MM Alam Road Gallery, Lahore",
+                embedUrl: "https://www.google.com/maps?q=MM+Alam+Road+Gulberg+III+Lahore&output=embed",
+                directionsUrl: "https://www.google.com/maps/search/?api=1&query=MM+Alam+Road+Gulberg+III+Lahore"
+            },
+            islamabad: {
+                label: "F-7 Markaz Jinnah Super, Islamabad",
+                embedUrl: "https://www.google.com/maps?q=F-7+Markaz+Jinnah+Super+Islamabad&output=embed",
+                directionsUrl: "https://www.google.com/maps/search/?api=1&query=F-7+Markaz+Jinnah+Super+Islamabad"
+            }
+        };
+
+        document.querySelectorAll(".store-card").forEach(card => {
+            card.addEventListener("click", function () {
+                const key = this.dataset.store;
+                const store = storeLocations[key];
+                if (!store) return;
+
+                document.querySelectorAll(".store-card").forEach(c => c.classList.remove("active"));
+                this.classList.add("active");
+
+                document.getElementById("storeMapFrame").src = store.embedUrl;
+                document.getElementById("activeStoreLabel").textContent = store.label;
+                document.getElementById("activeStoreDirections").href = store.directionsUrl;
+            });
+        });
+
+        // NAVBAR SCROLL EFFECT & ACTIVE LINK HIGHLIGHTING
+        const mainNavbar = document.getElementById("mainNavbar");
+        const navLinks = document.querySelectorAll("#mainNav .nav-link");
+        const sections = document.querySelectorAll("section[id]");
+
+        window.addEventListener("scroll", () => {
+            if (window.scrollY > 40) {
+                mainNavbar.classList.add("scrolled");
+            } else {
+                mainNavbar.classList.remove("scrolled");
+            }
+
+            let currentSection = "home";
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 140;
+                if (window.scrollY >= sectionTop) {
+                    currentSection = section.getAttribute("id");
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove("active");
+                if (link.getAttribute("href") === `#${currentSection}`) {
+                    link.classList.add("active");
+                }
+            });
+        });
+
+        // Collapse mobile menu when a nav link is clicked
+        navLinks.forEach(link => {
+            link.addEventListener("click", () => {
+                const navbarCollapse = document.getElementById("mainNav");
+                if (navbarCollapse.classList.contains("show")) {
+                    bootstrap.Collapse.getOrCreateInstance(navbarCollapse).hide();
+                }
+            });
+        });
+
+        // PRODUCT DATA
+        const products = [
+            { name: "Classic Heritage", category: "vintage", price: "Rs. 18,500", desc: "A timeless traditional design.", features: "Analog display, leather strap, quartz movement.", image: "assets/images/vin1.jpg" },
+            { name: "Royal Vintage", category: "vintage", price: "Rs. 22,000", desc: "Classic styling with sophistication.", features: "Gold-tone case, leather strap.", image: "assets/images/vin2.jpg" },
+            { name: "Heritage Gold", category: "vintage", price: "Rs. 25,500", desc: "An elegant traditional timepiece.", features: "Gold finish, classic dial.", image: "assets/images/vin3.jpg" },
+            { name: "Timeless Brown", category: "vintage", price: "Rs. 16,900", desc: "A refined vintage character.", features: "Brown leather strap, analog display.", image: "assets/images/vin4.jpg" },
+            { name: "Heritage Silver", category: "vintage", price: "Rs. 20,500", desc: "Minimal styling and traditional finish.", features: "Silver case, classic dial.", image: "assets/images/vin5.jpg" },
+            { name: "Executive Vintage", category: "vintage", price: "Rs. 27,000", desc: "A classic companion for formal occasions.", features: "Elegant dial, leather strap.", image: "assets/images/vin6.jpg" },
+            { name: "Heritage Black", category: "vintage", price: "Rs. 19,500", desc: "A clean black dial and traditional look.", features: "Black dial, metal case.", image: "assets/images/vin7.jpg" },
+            { name: "Royal Classic", category: "vintage", price: "Rs. 29,000", desc: "Traditional everyday elegance.", features: "Premium finish, leather strap.", image: "assets/images/vin8.jpg" },
+
+            { name: "Royal Diamond", category: "luxury", price: "Rs. 85,000", desc: "Sophisticated styling for special occasions.", features: "Premium dial, luxury finish.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Polaris_Chrono_Ice_Aurora_Prism_Packshot_2026.webp?crop=center&height=1140&v=1792155813&width=1140", fallback: "assets/images/lux7.jpg" },
+            { name: "Elite Chronograph", category: "luxury", price: "Rs. 92,000", desc: "A bold and detailed design.", features: "Chronograph-style dial, steel case.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Legacy_Chrono_Ice_Emerald_Glacier_Packshot_2026.webp?crop=center&height=1140&v=1792153187&width=1140", fallback: "assets/images/lux6.jpg" },
+            { name: "Gold Signature", category: "luxury", price: "Rs. 110,000", desc: "A striking gold finish.", features: "Gold-tone finish, premium bracelet.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Vanguard_Carbon_Chrono_Arctic_Tundra_Packshot_2026.webp?crop=center&height=1140&v=1792155960&width=1140", fallback: "assets/images/lux5.jpg" },
+            { name: "Midnight Elite", category: "luxury", price: "Rs. 78,000", desc: "A refined black design.", features: "Black dial, polished case.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_Prague_Skeleton_Automatic_Deluxe_Gold_Packshot_2026.webp?crop=center&height=1140&v=1792154905&width=1140", fallback: "assets/images/lux4.jpg" },
+            { name: "Platinum Edition", category: "luxury", price: "Rs. 125,000", desc: "Elegant silver styling.", features: "Silver-tone case, metal bracelet.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Vector_Sport_Gilded_Grove_Packshot_2026.webp?crop=center&height=1140&v=1792156059&width=1140", fallback: "assets/images/lux3.jpg" },
+            { name: "Grand Executive", category: "luxury", price: "Rs. 95,000", desc: "Sophisticated formal styling.", features: "Luxury dial, elegant bracelet.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Frosted_Stellar_Gold_Packshot_2026.webp?crop=center&height=1140&v=1792153108&width=1140", fallback: "assets/images/lux2.jpg" },
+            { name: "Imperial Collection", category: "luxury", price: "Rs. 145,000", desc: "A distinguished premium timepiece.", features: "Premium materials, detailed dial.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Intrepid_Sport_Ice_Gilded_White_Packshot_2026.webp?crop=center&height=1140&v=1792153140&width=1140", fallback: "assets/images/lux1.jpg" },
+            { name: "Sovereign Automatic", category: "luxury", price: "Rs. 135,000", desc: "A commanding automatic timepiece.", features: "Automatic movement, sapphire-style glass, steel bracelet.", image: "https://ralphchristian.com/cdn/shop/files/Ralph_Christian_The_Legacy_Chrono_Arctic_Azure_Packshot_2026.webp?crop=center&height=1140&v=1792155641&width=1140", fallback: "assets/images/lux1.jpg" },
+
+            { name: "Alberto Smart One", category: "smart", price: "Rs. 15,500", desc: "Smart features for everyday convenience.", features: "Touch display, activity tracking.", image: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSiNe8LCqGXdWAj7qStYVFQ-8SBNNS7G_W6PluAqm9qFQ&s=10" },
+            { name: "Smart Pro X", category: "smart", price: "Rs. 21,000", desc: "Modern digital display and style.", features: "Touchscreen, fitness tracking.", image: "https://zerolifestyle.co/cdn/shop/files/BLACKWATCHFACE.webp?v=1755331884&width=700" },
+            { name: "Active Connect", category: "smart", price: "Rs. 18,900", desc: "Stay connected every day.", features: "Activity tracking, Bluetooth.", image: "https://zerolifestyle.co/cdn/shop/files/ignite_gold-1.webp?v=1770641858&width=700" },
+            { name: "Smart Elite", category: "smart", price: "Rs. 25,000", desc: "Premium smartwatch styling.", features: "Touchscreen, notifications.", image: "https://zerolifestyle.co/cdn/shop/files/BLACK_01.webp?v=1771835855&width=700" },
+            { name: "Fitness Track Pro", category: "smart", price: "Rs. 13,500", desc: "A companion for daily activities.", features: "Step tracking, activity monitoring.", image: "https://zerolifestyle.co/cdn/shop/files/CopperSilver_1.webp?v=1756127463&width=700" },
+            { name: "Smart Active S", category: "smart", price: "Rs. 17,900", desc: "A modern everyday design.", features: "Bluetooth, fitness tracking.", image: "https://zerolifestyle.co/cdn/shop/files/Starlight_1.webp?v=1725950518&width=700" },
+            { name: "Alberto Pulse", category: "smart", price: "Rs. 22,500", desc: "Useful features for daily life.", features: "Notifications, activity tracking.", image: "https://zerolifestyle.co/cdn/shop/files/STRAP01.webp?v=1754740631&width=700" },
+            { name: "Smart Infinity", category: "smart", price: "Rs. 28,000", desc: "Contemporary connected technology.", features: "Touch display, Bluetooth.", image: "https://zerolifestyle.co/cdn/shop/files/02_14d4c7f7-c21c-49be-8519-5f340b58ebd5.webp?v=1734007033&width=700" }
+        ];
+
+        // ===== SHOPPING CART STATE & LOGIC =====
+        let cart = JSON.parse(localStorage.getItem("alberto_cart")) || [];
+        let activeModalProductIndex = null;
+
+        function parsePrice(priceStr) {
+            return parseInt(priceStr.replace(/[^0-9]/g, ""), 10) || 0;
+        }
+
+        function formatPrice(num) {
+            return "Rs. " + num.toLocaleString("en-PK");
+        }
+
+        function saveCart() {
+            localStorage.setItem("alberto_cart", JSON.stringify(cart));
+        }
+
+        function showCartToast(message) {
+            const toastEl = document.getElementById("cartToast");
+            document.getElementById("cartToastMessage").textContent = message;
+            bootstrap.Toast.getOrCreateInstance(toastEl, { delay: 2400 }).show();
+        }
+
+        function addToCart(index) {
+            const product = products[index];
+            if (!product) return;
+
+            const existingItem = cart.find(item => item.name === product.name);
+            if (existingItem) {
+                existingItem.qty += 1;
+            } else {
+                cart.push({
+                    name: product.name,
+                    price: product.price,
+                    numericPrice: parsePrice(product.price),
+                    image: product.image,
+                    fallback: product.fallback || "",
+                    qty: 1
+                });
+            }
+
+            saveCart();
+            renderCart();
+            showCartToast(`"${product.name}" added to your cart.`);
+        }
+
+        function updateQuantity(index, delta) {
+            if (!cart[index]) return;
+            cart[index].qty += delta;
+            if (cart[index].qty <= 0) {
+                cart.splice(index, 1);
+            }
+            saveCart();
+            renderCart();
+        }
+
+        function removeFromCart(index) {
+            cart.splice(index, 1);
+            saveCart();
+            renderCart();
+        }
+
+        function renderCart() {
+            const cartItemsContainer = document.getElementById("cartItemsContainer");
+            const cartCountEl = document.getElementById("cartCount");
+            const cartFooter = document.getElementById("cartFooter");
+            const cartSubtotalEl = document.getElementById("cartSubtotal");
+
+            const totalItems = cart.reduce((sum, item) => sum + item.qty, 0);
+            const subtotal = cart.reduce((sum, item) => sum + item.numericPrice * item.qty, 0);
+
+            cartCountEl.textContent = totalItems;
+            cartSubtotalEl.textContent = formatPrice(subtotal);
+
+            if (cart.length === 0) {
+                cartFooter.style.display = "none";
+                cartItemsContainer.innerHTML = `
+                    <div class="text-center py-5">
+                        <div style="font-size:2.5rem; color:var(--gold); opacity:0.65;">⌚</div>
+                        <h6 class="mt-3" style="font-family:var(--font-heading); letter-spacing:1px;">Your Cart is Empty</h6>
+                        <p class="section-description small px-3">Explore our collections to add a timeless piece to your selection.</p>
+                        <button type="button" class="gold-btn mt-2" data-bs-dismiss="offcanvas">BROWSE WATCHES</button>
+                    </div>
+                `;
+                return;
+            }
+
+            cartFooter.style.display = "block";
+            cartItemsContainer.innerHTML = cart.map((item, idx) => `
+                <div class="cart-item-card">
+                    <img src="${item.image}" alt="${item.name}" class="cart-item-img"
+                        ${item.fallback ? `onerror="this.onerror=null;this.src='${item.fallback}'"` : ""}>
+                    <div class="flex-grow-1">
+                        <div class="cart-item-title">${item.name}</div>
+                        <div class="cart-item-price">${item.price}</div>
+                        <div class="qty-control">
+                            <button type="button" class="qty-btn" onclick="updateQuantity(${idx}, -1)" aria-label="Decrease quantity">−</button>
+                            <span class="qty-value">${item.qty}</span>
+                            <button type="button" class="qty-btn" onclick="updateQuantity(${idx}, 1)" aria-label="Increase quantity">+</button>
+                        </div>
+                    </div>
+                    <button type="button" class="remove-item-btn" onclick="removeFromCart(${idx})" title="Remove item" aria-label="Remove item">✕</button>
+                </div>
+            `).join("");
+        }
+
+        document.getElementById("clearCartBtn").addEventListener("click", () => {
+            cart = [];
+            saveCart();
+            renderCart();
+        });
+
+        document.getElementById("checkoutBtn").addEventListener("click", () => {
+            const total = document.getElementById("cartSubtotal").textContent;
+            cart = [];
+            saveCart();
+            renderCart();
+            bootstrap.Offcanvas.getOrCreateInstance(document.getElementById("cartOffcanvas")).hide();
+            showCartToast(`Order placed (${total}). Thank you for choosing Alberto!`);
+        });
+
+        // DISPLAY PRODUCTS
+        const container = document.getElementById("productContainer");
+
+        function displayProducts(category = "all") {
+            container.innerHTML = "";
+
+            products.forEach((product, index) => {
+                if (category !== "all" && product.category !== category) return;
+
+                const column = document.createElement("div");
+                column.className = "col-12 col-sm-6 col-lg-3";
+
+                column.innerHTML = `
+        <article class="product-card">
+            <div class="image-wrap">
+                <span class="product-badge">${product.category}</span>
+                <img src="${product.image}" class="product-img"
+                    alt="${product.name}" loading="lazy"
+                    ${product.fallback ? `onerror="this.onerror=null;this.src='${product.fallback}'"` : ""}>
+                <div class="image-shade"></div>
+                <button class="quick-view" onclick="showDetails(${index})">QUICK VIEW</button>
+            </div>
+            <div class="card-body">
+                <p class="category-label">${product.category} collection</p>
+                <h5 class="product-name">${product.name}</h5>
+                <div class="card-divider"></div>
+                <p class="product-desc">${product.desc}</p>
+                <div class="card-footer-row">
+                    <span class="product-price">${product.price}</span>
+                    <div class="card-btn-group">
+                        <button type="button" class="add-cart-btn" onclick="addToCart(${index})">Add to Cart</button>
+                        <button type="button" class="details-btn" onclick="showDetails(${index})">View Details</button>
+                    </div>
+                </div>
+            </div>
+        </article>`;
+
+                container.appendChild(column);
+            });
+        }
+
+        // FILTER BUTTONS
+        document.querySelectorAll(".filter-btn").forEach(button => {
+            button.addEventListener("click", function () {
+                document.querySelectorAll(".filter-btn").forEach(btn => btn.classList.remove("active"));
+                this.classList.add("active");
+                displayProducts(this.dataset.filter);
+            });
+        });
+
+        // PRODUCT DETAILS MODAL
+        function showDetails(index) {
+            const product = products[index];
+            activeModalProductIndex = index;
+
+            document.getElementById("modalImage").src = product.image;
+            document.getElementById("modalName").textContent = product.name;
+            document.getElementById("modalCategory").textContent = product.category + " Collection";
+            document.getElementById("modalDescription").textContent = product.desc;
+            document.getElementById("modalPrice").textContent = product.price;
+            document.getElementById("modalFeatures").textContent = product.features;
+
+            bootstrap.Modal.getOrCreateInstance(document.getElementById("productModal")).show();
+        }
+
+        document.getElementById("modalAddToCartBtn").addEventListener("click", () => {
+            if (activeModalProductIndex !== null) {
+                addToCart(activeModalProductIndex);
+                bootstrap.Modal.getOrCreateInstance(document.getElementById("productModal")).hide();
+            }
+        });
+
+        // INITIALIZE
+        displayProducts();
+        renderCart();
+
+        // DEMO CONTACT FORM
+        document.getElementById("contactForm").addEventListener("submit", function (event) {
+            event.preventDefault();
+            document.getElementById("formMessage").textContent =
+                "Thank you! Your message has been received in this demo.";
+            this.reset();
+        });
+    </script>
+
+</body>
+
+</html>
